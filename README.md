@@ -1,9 +1,20 @@
 # A Poem for the Last Message You Never Sent
 
-A short poem about a message typed, held, and never sent — a birthday wish that turns into a quiet reckoning with whose beginning it really was. Two voices meet at a clinic door, a birth record changes hands, and the last line reframes the first.
+[![make.fun](https://make.fun/badge/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0.svg)](https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0)
+[![rank](https://make.fun/badge/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0/haidildariell/unsent-message-poem-v1-entry/rank.svg)](https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0)
+[![reward](https://make.fun/badge/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0/haidildariell/unsent-message-poem-v1-entry/reward.svg)](https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0)
 
 https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0
 
-[![make.fun](https://make.fun/badge/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0.svg)](https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0)
-[![Rank](https://make.fun/badge/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0/haidildariell/unsent-message-poem-v1-entry/rank.svg)](https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0)
-[![Reward](https://make.fun/badge/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0/haidildariell/unsent-message-poem-v1-entry/reward.svg)](https://make.fun/bounty/u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0)
+A short poem about a message that was typed, never sent, and the
+reversal it carries: the speaker came to bless someone else's
+thirtieth birthday and discovered the first line was about himself.
+
+## Run
+
+```sh
+python3 main.py
+```
+
+This writes the poem to `/output/entry.txt` (533 characters).
+Pure Python standard library, deterministic, no network access.
